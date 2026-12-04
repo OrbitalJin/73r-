@@ -53,10 +53,7 @@ class Collector:
         Read a command from the user.
         """
         return self.prompt(
-            prompt = "{green}>>>{end} {blue}{path}{end} ".format(
-                green = colors.OKGREEN,
-                blue  = colors.OKCYAN,
-                end   = colors.ENDC,
+            prompt = ">>>{path} ".format(
                 path  = self.sys.fs.disk.current.path(),
             ))
 

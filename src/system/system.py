@@ -20,7 +20,7 @@ class System(MemoryBuffer):
         self._io: IOController = IOController(self)
         self._fs: FileSystem = FileSystem(self)
         self._memPtr: int = 0
-        self._author: str = "Johan & Mumei"
+        self._author: str = "Saad & Mumei"
         
     def malloc(self) -> int:
         """

@@ -1,21 +1,21 @@
-[tool.poetry]
-name = "73r-"
+[project]
+name = "terminus"
 version = "0.1.0"
-description = "Terminal based game"
-authors = ["OrbitalJin, Mumei00"]
-license = "MIT"
+description = "Add your description here"
 readme = "README.md"
+authors = [
+    { name = "horijin", email = "ouzaher.saad@yahoo.fr" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "psutil>=7.2.2",
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+]
 
-[tool.poetry.dependencies]
-python = ">=3.8.5, <3.12"
-rich = "^13.5.2"
-psutil = "^5.9.5"
-textual = "^0.42.0"
-pyreadline3 = "^3.4.1"
-
-[tool.poetry.group.dev.dependencies]
-pyinstaller = "^5.13.0"
+[project.scripts]
+terminus = "terminus:main"
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
